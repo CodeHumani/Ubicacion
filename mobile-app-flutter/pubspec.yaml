@@ -1,0 +1,38 @@
+name: gps_tracker_mobile
+description: Aplicación móvil para captura y envío de datos GPS
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Captura de ubicación GPS
+  geolocator: ^10.1.0
+  
+  # Permisos
+  permission_handler: ^11.0.1
+  
+  # HTTP requests
+  http: ^1.1.0
+  
+  # Estado y gestión
+  provider: ^6.1.0
+  
+  # Información del dispositivo
+  device_info_plus: ^9.1.0
+  
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
